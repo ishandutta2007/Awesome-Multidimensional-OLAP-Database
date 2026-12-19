@@ -49,37 +49,37 @@ The global **OLAP database and systems market** is estimated at **$15 billion to
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **Columnar OLAP database** for petabyte-scale analytics with high ingestion rates. **Architecture**: LSM-tree-based MergeTree engines, **vectorized query execution** with optional code compilation, aggressive data pruning. **Best for**: high-performance analytical queries on tables with trillions of rows and hundreds of columns.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   **In-process analytical SQL database** designed for fast local OLAP workloads without external server setup. **Best for**: embedded analytics, data science workflows, and querying Parquet/CSV/Arrow datasets directly.
 
-- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   **Modern MPP analytical database** for real-time OLAP, high-concurrency point queries, and lakehouse federation. **Best for**: unified real-time reporting, ad-hoc multidimensional analysis, and high-throughput ingestion.
 
-- **[Apache Druid](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+- **[Apache Druid](https://github.com/apache/druid)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
   **Real-time analytics database** for fast slice-and-dice OLAP queries on large datasets. **Key features**: columnar storage, distributed cluster scaling to trillions of records, **Roaring/CONCISE bitmap indexes**, and **time-based partitioning**. **Best for**: high-insert-rate event data needing sub-second to few-second query latencies.
 
-- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   **Next-generation MPP database** for real-time analytics—**fully vectorized engine**, cost-based optimizer (CBO), and **intelligent materialized views**. **Best for**: teams wanting sub-second multi-table joins with real-time updates and high concurrency.
 
-- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   **Real-time distributed OLAP datastore** purpose-built for **low-latency, high-throughput user-facing analytics**. **Best for**: personalized dashboards, anomaly detection, and ad-hoc exploration at hundreds of thousands of QPS.
 
-- **[Apache Kylin](https://github.com/apache/kylin)** [![GitHub stars](https://img.shields.io/github/stars/apache/kylin?style=social&color=white)](https://github.com/apache/kylin/stargazers)  
+- **[Apache Kylin](https://github.com/apache/kylin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kylin?style=social&color=white)](https://github.com/apache/kylin/stargazers)  
   **Distributed analytical data warehouse** with **pre-calculated OLAP cubes** on big data frameworks. **Best for**: sub-second SQL/MDX queries over petabyte-scale data lakes using cube pre-aggregation.
 
-- **[chDB](https://github.com/chdb-io/chdb)** [![GitHub stars](https://img.shields.io/github/stars/chdb-io/chdb?style=social&color=white)](https://github.com/chdb-io/chdb/stargazers)  
+- **[chDB](https://github.com/chdb-io/chdb)** [![GitHub_Stars](https://img.shields.io/github/stars/chdb-io/chdb?style=social&color=white)](https://github.com/chdb-io/chdb/stargazers)  
   **ClickHouse embedded as an in-process OLAP engine** (inspired by DuckDB)—pass source and result data between database and application without copying. **Best for**: developers wanting ClickHouse performance embedded in Python/Go/Rust/Node applications.
 
-- **[Cubes](https://github.com/DataBrewery/cubes)** [![GitHub stars](https://img.shields.io/github/stars/DataBrewery/cubes?style=social&color=white)](https://github.com/DataBrewery/cubes/stargazers)  
+- **[Cubes](https://github.com/DataBrewery/cubes)** [![GitHub_Stars](https://img.shields.io/github/stars/DataBrewery/cubes?style=social&color=white)](https://github.com/DataBrewery/cubes/stargazers)  
   **Lightweight Python OLAP framework** and HTTP server for multidimensional modeling, slicing, dicing, and drill-down over relational databases. **Best for**: lightweight Python-based cube modeling and RESTful OLAP APIs.
 
-- **[Mondrian](https://github.com/pentaho/mondrian)** [![GitHub stars](https://img.shields.io/github/stars/pentaho/mondrian?style=social&color=white)](https://github.com/pentaho/mondrian/stargazers)  
+- **[Mondrian](https://github.com/pentaho/mondrian)** [![GitHub_Stars](https://img.shields.io/github/stars/pentaho/mondrian?style=social&color=white)](https://github.com/pentaho/mondrian/stargazers)  
   **Classic open-source ROLAP (Relational OLAP) engine** written in Java, executing **MDX queries** against relational databases with XMLA support. **Best for**: traditional BI stacks needing MDX/XMLA cube semantics over SQL warehouses.
 
-- **[Epiphany](https://github.com/WilliamSmithEdward/Epiphany)** [![GitHub stars](https://img.shields.io/github/stars/WilliamSmithEdward/Epiphany?style=social&color=white)](https://github.com/WilliamSmithEdward/Epiphany/stargazers)  
+- **[Epiphany](https://github.com/WilliamSmithEdward/Epiphany)** [![GitHub_Stars](https://img.shields.io/github/stars/WilliamSmithEdward/Epiphany?style=social&color=white)](https://github.com/WilliamSmithEdward/Epiphany/stargazers)  
   **Self-hostable, in-memory multidimensional OLAP server** (MIT)—**the closest open-source equivalent to TM1/Planning Analytics**. **Modeling**: cubes over dimensions with numeric, consolidated, and string elements; **Model-as-code** in Git. **Query**: MDX-based subsets, views, and **pivot grid with write-back**. **Best for**: teams wanting a self-hosted, TM1-style OLAP server with write-back, MDX, and Git-versioned models.
 
 ## 🤝 How to Contribute
